@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Mood Board — Creative Canvas</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='4' y='4' width='24' height='24' rx='3' fill='%236c5ce7'/></svg>" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="toolbar">
+      <div class="toolbar-left">
+        <h2>Mood Board</h2>
+      </div>
+      <div class="toolbar-center">
+        <button id="add-note-btn" class="tool-btn" title="Add Sticky Note">📝 Note</button>
+        <button id="add-color-btn" class="tool-btn" title="Add Color Swatch">🎨 Color</button>
+        <label class="tool-btn" title="Upload Image">
+          🖼️ Image
+          <input type="file" id="image-upload" accept="image/*" hidden />
+        </label>
+        <button id="clear-btn" class="tool-btn" title="Clear Board">🗑️ Clear</button>
+      </div>
+      <div class="toolbar-right">
+        <button id="export-btn" class="tool-btn primary-btn" title="Export as PNG">⬇ Export</button>
+      </div>
+    </div>
+
+    <div class="board-container">
+      <div id="board" class="board">
+        <div class="board-grid"></div>
+        <div id="items-container"></div>
+      </div>
+    </div>
+
+    <div id="palette-panel" class="palette-panel hidden">
+      <div class="palette-header">
+        <span>Color Palette</span>
+        <button id="close-palette" class="tool-btn small">✕</button>
+      </div>
+      <div id="palette-colors" class="palette-colors"></div>
+    </div>
+
+    <footer>
+      <div class="quality-badge" id="quality-badge">HD</div>
+      <div class="fps-display" id="fps-display">-- FPS</div>
+    </footer>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
